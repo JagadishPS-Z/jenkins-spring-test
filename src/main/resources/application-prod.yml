@@ -1,0 +1,6 @@
+server:
+  port: 8083
+
+app:
+  env: PROD
+  greeting: "Hello from PROD environment!"

@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: spring-jenkins-demo
+
+server:
+  port: 8081
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+app:
+  env: LOCAL
+  version: 1.0.0
+  greeting: "Hello from LOCAL environment!"

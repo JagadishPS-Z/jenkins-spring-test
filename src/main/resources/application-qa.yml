@@ -1,0 +1,6 @@
+server:
+  port: 8082
+
+app:
+  env: QA
+  greeting: "Hello from QA environment!"
